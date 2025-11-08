@@ -1,0 +1,14 @@
+.gameover h2 span {
+    color: #ecfa00;
+    font-size: 1.5em;
+  }
+  
+  .gameover h3 {
+    margin-bottom: 2em;
+  }
+  
+  .gameover h3 span {
+    color: #ecfa00;
+    font-size: 1.5em;
+    font-weight: bold;
+  }

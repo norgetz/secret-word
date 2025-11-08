@@ -1,0 +1,37 @@
+.start h1 {
+    font-size: 3.5em;
+  }
+  
+  .start p {
+    margin-bottom: 2em;
+    color: #ecfa00;
+  }
+  
+  /* Missão 1: Estilos da Dificuldade */
+  .difficulty-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  
+  .difficulty-container button {
+    padding: 5px 15px;
+    height: 40px;
+    font-size: 0.9em;
+    background: #333; 
+    border: 2px solid #555;
+    transition: all 0.3s;
+  }
+  
+  .difficulty-container button.active {
+    background: #ecfa00; 
+    color: #1646a0;
+    border-color: #ecfa00;
+    font-weight: bold;
+  }
+  
+  /* Reajustar o botão principal para ficar visível */
+  .start > button:last-child {
+    margin-top: 20px;
+  }
